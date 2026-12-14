@@ -1,0 +1,281 @@
+[
+  {
+    "id": "b01",
+    "name": "Emerald Hydration",
+    "method": "juice",
+    "ingredients": 6,
+    "energy": 66.1,
+    "protein": 0.9086000000000001,
+    "missingEnergy": 4,
+    "missingProtein": 4,
+    "unresolved": [
+      "large cucumbers",
+      "green apple",
+      "mint leaves",
+      "tsp sea salt"
+    ],
+    "valid": true
+  },
+  {
+    "id": "b02",
+    "name": "Golden Revival",
+    "method": "juice",
+    "ingredients": 6,
+    "energy": 121.38,
+    "protein": 1.8900000000000001,
+    "missingEnergy": 4,
+    "missingProtein": 4,
+    "unresolved": [
+      "pineapple, peeled",
+      "carrots",
+      "inch ginger",
+      "tsp turmeric"
+    ],
+    "valid": true
+  },
+  {
+    "id": "b03",
+    "name": "Crimson Performance",
+    "method": "juice",
+    "ingredients": 5,
+    "energy": 10.56,
+    "protein": 0.16799999999999998,
+    "missingEnergy": 4,
+    "missingProtein": 4,
+    "unresolved": [
+      "medium beets",
+      "red apples",
+      "carrots",
+      "inch ginger"
+    ],
+    "valid": true
+  },
+  {
+    "id": "b04",
+    "name": "Watermelon Recharge",
+    "method": "juice",
+    "ingredients": 6,
+    "energy": 66.1,
+    "protein": 0.9086000000000001,
+    "missingEnergy": 4,
+    "missingProtein": 4,
+    "unresolved": [
+      "cups seedless watermelon",
+      "cucumber",
+      "mint leaves",
+      "tsp sea salt"
+    ],
+    "valid": true
+  },
+  {
+    "id": "b05",
+    "name": "Green Foundation",
+    "method": "juice",
+    "ingredients": 7,
+    "energy": 10.56,
+    "protein": 0.16799999999999998,
+    "missingEnergy": 6,
+    "missingProtein": 6,
+    "unresolved": [
+      "cups spinach",
+      "cup kale",
+      "celery stalks",
+      "cucumber",
+      "green apples",
+      "inch ginger"
+    ],
+    "valid": true
+  },
+  {
+    "id": "b06",
+    "name": "Hibiscus Bloom",
+    "method": "brew",
+    "ingredients": 4,
+    "energy": 11,
+    "protein": 0.1848,
+    "missingEnergy": 2,
+    "missingProtein": 2,
+    "unresolved": [
+      "cup strawberries",
+      "pineapple, peeled"
+    ],
+    "valid": true
+  },
+  {
+    "id": "b07",
+    "name": "Tropical Fuel",
+    "method": "juice",
+    "ingredients": 5,
+    "energy": 121.6,
+    "protein": 1.8984,
+    "missingEnergy": 3,
+    "missingProtein": 3,
+    "unresolved": [
+      "pineapple, peeled",
+      "carrots",
+      "red apple"
+    ],
+    "valid": true
+  },
+  {
+    "id": "b08",
+    "name": "Ruby Recovery",
+    "method": "juice",
+    "ingredients": 5,
+    "energy": 5.28,
+    "protein": 0.08399999999999999,
+    "missingEnergy": 4,
+    "missingProtein": 4,
+    "unresolved": [
+      "cup pomegranate arils",
+      "cup blueberries",
+      "red apples",
+      "cucumber"
+    ],
+    "valid": true
+  },
+  {
+    "id": "b09",
+    "name": "Evening Reset",
+    "method": "juice",
+    "ingredients": 5,
+    "energy": 5.28,
+    "protein": 0.08399999999999999,
+    "missingEnergy": 4,
+    "missingProtein": 4,
+    "unresolved": [
+      "pears",
+      "large cucumber",
+      "inch ginger",
+      "mint leaves"
+    ],
+    "valid": true
+  },
+  {
+    "id": "b10",
+    "name": "Citrus Ascension",
+    "method": "juice",
+    "ingredients": 5,
+    "energy": 235.56,
+    "protein": 3.2479999999999998,
+    "missingEnergy": 2,
+    "missingProtein": 2,
+    "unresolved": [
+      "tsp honey",
+      "rosemary sprig"
+    ],
+    "valid": true
+  },
+  {
+    "id": "b11",
+    "name": "The Cornerstone",
+    "method": "blend",
+    "ingredients": 7,
+    "energy": 583.48,
+    "protein": 19.985399999999995,
+    "missingEnergy": 3,
+    "missingProtein": 3,
+    "unresolved": [
+      "scoop chocolate whey",
+      "cup rolled oats",
+      "cup nonfat plain Greek yogurt"
+    ],
+    "valid": true
+  },
+  {
+    "id": "atelier-shake-0",
+    "name": "The Foundational Shake",
+    "method": "blend",
+    "ingredients": 5,
+    "energy": 511.35747309194727,
+    "protein": 18.243305577698916,
+    "missingEnergy": 1,
+    "missingProtein": 1,
+    "unresolved": [],
+    "valid": true
+  },
+  {
+    "id": "atelier-shake-1",
+    "name": "The Cacao Reserve",
+    "method": "blend",
+    "ingredients": 6,
+    "energy": 649.8929677103367,
+    "protein": 24.4012466932387,
+    "missingEnergy": 1,
+    "missingProtein": 1,
+    "unresolved": [],
+    "valid": true
+  },
+  {
+    "id": "atelier-shake-2",
+    "name": "The Crimson Orchard",
+    "method": "blend",
+    "ingredients": 6,
+    "energy": 320.51596155077647,
+    "protein": 20.648453462351245,
+    "missingEnergy": 1,
+    "missingProtein": 1,
+    "unresolved": [],
+    "valid": true
+  },
+  {
+    "id": "atelier-shake-3",
+    "name": "The Golden Coast",
+    "method": "blend",
+    "ingredients": 5,
+    "energy": 275.0999500359774,
+    "protein": 17.624554944884167,
+    "missingEnergy": 1,
+    "missingProtein": 1,
+    "unresolved": [],
+    "valid": true
+  },
+  {
+    "id": "atelier-shake-4",
+    "name": "The Morning Atelier",
+    "method": "blend",
+    "ingredients": 6,
+    "energy": 394.57747309194724,
+    "protein": 14.426705577698916,
+    "missingEnergy": 1,
+    "missingProtein": 1,
+    "unresolved": [],
+    "valid": true
+  },
+  {
+    "id": "atelier-shake-5",
+    "name": "The Indigo Reserve",
+    "method": "blend",
+    "ingredients": 6,
+    "energy": 440.85596155077644,
+    "protein": 17.937053462351244,
+    "missingEnergy": 1,
+    "missingProtein": 1,
+    "unresolved": [],
+    "valid": true
+  },
+  {
+    "id": "atelier-shake-6",
+    "name": "The Autumn Harvest",
+    "method": "blend",
+    "ingredients": 6,
+    "energy": 490.05747309194726,
+    "protein": 17.205105577698916,
+    "missingEnergy": 1,
+    "missingProtein": 1,
+    "unresolved": [],
+    "valid": true
+  },
+  {
+    "id": "atelier-shake-7",
+    "name": "The Evening Reserve",
+    "method": "blend",
+    "ingredients": 5,
+    "energy": 320.59596155077645,
+    "protein": 27.226853462351244,
+    "missingEnergy": 1,
+    "missingProtein": 1,
+    "unresolved": [],
+    "valid": true
+  }
+]

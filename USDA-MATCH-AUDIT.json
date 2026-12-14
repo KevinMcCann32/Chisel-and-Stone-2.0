@@ -1,0 +1,995 @@
+[
+  {
+    "ingredient": "sirloin steak",
+    "status": "estimated",
+    "fdc_id": 168726,
+    "description": "Beef, top sirloin, steak, separable lean and fat, trimmed to 1/8\" fat, all grades, raw",
+    "nutrients": 30,
+    "units": {}
+  },
+  {
+    "ingredient": "sweet potato",
+    "status": "verified",
+    "fdc_id": 168482,
+    "description": "Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)",
+    "nutrients": 31,
+    "units": {
+      "cup": 133
+    }
+  },
+  {
+    "ingredient": "eggs",
+    "status": "verified",
+    "fdc_id": 171287,
+    "description": "Egg, whole, raw, fresh",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "bell pepper",
+    "status": "estimated",
+    "fdc_id": 170108,
+    "description": "Peppers, sweet, red, raw",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "onion",
+    "status": "verified",
+    "fdc_id": 170000,
+    "description": "Onions, raw",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "olive oil",
+    "status": "verified",
+    "fdc_id": 171413,
+    "description": "Oil, olive, salad or cooking",
+    "nutrients": 31,
+    "units": {
+      "cup": 216.0,
+      "tsp": 4.5
+    }
+  },
+  {
+    "ingredient": "flour tortilla",
+    "status": "estimated",
+    "fdc_id": 167535,
+    "description": "Tortillas, ready-to-bake or -fry, flour, shelf stable",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "black beans cooked",
+    "status": "estimated",
+    "fdc_id": 173735,
+    "description": "Beans, black, mature seeds, cooked, boiled, without salt",
+    "nutrients": 31,
+    "units": {
+      "cup": 172.0
+    }
+  },
+  {
+    "ingredient": "potato",
+    "status": "verified",
+    "fdc_id": 170026,
+    "description": "Potatoes, flesh and skin, raw",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "cheddar",
+    "status": "verified",
+    "fdc_id": 173414,
+    "description": "Cheese, cheddar (Includes foods for USDA's Food Distribution Program)",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "salsa",
+    "status": "estimated",
+    "fdc_id": 174524,
+    "description": "Sauce, salsa, ready-to-serve",
+    "nutrients": 31,
+    "units": {
+      "tbsp": 18.0
+    }
+  },
+  {
+    "ingredient": "whole wheat bread",
+    "status": "estimated",
+    "fdc_id": 172688,
+    "description": "Bread, whole-wheat, commercially prepared",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "milk",
+    "status": "estimated",
+    "fdc_id": 171265,
+    "description": "Milk, whole, 3.25% milkfat, with added vitamin D",
+    "nutrients": 31,
+    "units": {
+      "cup": 244.0,
+      "tbsp": 15.0
+    }
+  },
+  {
+    "ingredient": "Greek yogurt",
+    "status": "estimated",
+    "fdc_id": 170894,
+    "description": "Yogurt, Greek, plain, nonfat (Includes foods for USDA's Food Distribution Program)",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "berries",
+    "status": "unresolved"
+  },
+  {
+    "ingredient": "maple syrup",
+    "status": "verified",
+    "fdc_id": 169661,
+    "description": "Syrups, maple",
+    "nutrients": 31,
+    "units": {
+      "cup": 315.0,
+      "tbsp": 20.0
+    }
+  },
+  {
+    "ingredient": "rolled oats",
+    "status": "estimated",
+    "fdc_id": 173904,
+    "description": "Cereals, oats, regular and quick, not fortified, dry",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "whey protein",
+    "status": "unresolved"
+  },
+  {
+    "ingredient": "banana",
+    "status": "verified",
+    "fdc_id": 173944,
+    "description": "Bananas, raw",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "peanut butter",
+    "status": "estimated",
+    "fdc_id": 174266,
+    "description": "Peanut butter, smooth style, with salt (Includes foods for USDA's Food Distribution Program)",
+    "nutrients": 31,
+    "units": {
+      "cup": 258.0,
+      "tbsp": 16.0
+    }
+  },
+  {
+    "ingredient": "spinach",
+    "status": "verified",
+    "fdc_id": 168462,
+    "description": "Spinach, raw",
+    "nutrients": 31,
+    "units": {
+      "cup": 30.0
+    }
+  },
+  {
+    "ingredient": "tomato",
+    "status": "estimated",
+    "fdc_id": 170457,
+    "description": "Tomatoes, red, ripe, raw, year round average",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "feta",
+    "status": "verified",
+    "fdc_id": 173420,
+    "description": "Cheese, feta",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "dry rice",
+    "status": "estimated",
+    "fdc_id": 168877,
+    "description": "Rice, white, long-grain, regular, raw, enriched",
+    "nutrients": 31,
+    "units": {
+      "cup": 185.0
+    }
+  },
+  {
+    "ingredient": "chicken breast",
+    "status": "estimated",
+    "fdc_id": 171077,
+    "description": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "mixed vegetables",
+    "status": "unresolved"
+  },
+  {
+    "ingredient": "soy sauce",
+    "status": "estimated",
+    "fdc_id": 174277,
+    "description": "Soy sauce made from soy and wheat (shoyu)",
+    "nutrients": 31,
+    "units": {
+      "cup": 255.0,
+      "tbsp": 16.0,
+      "tsp": 5.3
+    }
+  },
+  {
+    "ingredient": "sesame oil",
+    "status": "verified",
+    "fdc_id": 171016,
+    "description": "Oil, sesame, salad or cooking",
+    "nutrients": 30,
+    "units": {
+      "cup": 218.0,
+      "tsp": 4.5
+    }
+  },
+  {
+    "ingredient": "edamame shelled",
+    "status": "estimated",
+    "fdc_id": 168410,
+    "description": "Edamame, frozen, unprepared",
+    "nutrients": 25,
+    "units": {
+      "cup": 118.0
+    }
+  },
+  {
+    "ingredient": "cucumber",
+    "status": "estimated",
+    "fdc_id": 168409,
+    "description": "Cucumber, with peel, raw",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "chorizo",
+    "status": "estimated",
+    "fdc_id": 173859,
+    "description": "Sausage, pork, chorizo, link or ground, raw",
+    "nutrients": 30,
+    "units": {}
+  },
+  {
+    "ingredient": "enchilada sauce",
+    "status": "estimated",
+    "fdc_id": 174074,
+    "description": "Sauce, enchilada, red, mild, ready to serve",
+    "nutrients": 31,
+    "units": {
+      "cup": 224.0
+    }
+  },
+  {
+    "ingredient": "ricotta",
+    "status": "estimated",
+    "fdc_id": 170851,
+    "description": "Cheese, ricotta, whole milk",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "pizza dough",
+    "status": "unresolved"
+  },
+  {
+    "ingredient": "bacon",
+    "status": "estimated",
+    "fdc_id": 168277,
+    "description": "Pork, cured, bacon, unprepared",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "dry pasta",
+    "status": "estimated",
+    "fdc_id": 169736,
+    "description": "Pasta, dry, enriched",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "parmesan",
+    "status": "estimated",
+    "fdc_id": 170848,
+    "description": "Cheese, parmesan, hard",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "lean ground beef",
+    "status": "estimated",
+    "fdc_id": 174030,
+    "description": "Beef, ground, 90% lean meat / 10% fat, raw",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "broccoli",
+    "status": "verified",
+    "fdc_id": 170379,
+    "description": "Broccoli, raw",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "carrot",
+    "status": "verified",
+    "fdc_id": 170393,
+    "description": "Carrots, raw",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "honey",
+    "status": "verified",
+    "fdc_id": 169640,
+    "description": "Honey",
+    "nutrients": 31,
+    "units": {
+      "cup": 339.0,
+      "tbsp": 21.0
+    }
+  },
+  {
+    "ingredient": "corn",
+    "status": "estimated",
+    "fdc_id": 169998,
+    "description": "Corn, sweet, yellow, raw",
+    "nutrients": 31,
+    "units": {
+      "cup": 145.0
+    }
+  },
+  {
+    "ingredient": "avocado",
+    "status": "verified",
+    "fdc_id": 171705,
+    "description": "Avocados, raw, all commercial varieties",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "green beans",
+    "status": "verified",
+    "fdc_id": 169961,
+    "description": "Beans, snap, green, raw",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "lemon juice",
+    "status": "verified",
+    "fdc_id": 167747,
+    "description": "Lemon juice, raw",
+    "nutrients": 31,
+    "units": {
+      "cup": 244.0
+    }
+  },
+  {
+    "ingredient": "bread roll",
+    "status": "unresolved"
+  },
+  {
+    "ingredient": "flour",
+    "status": "estimated",
+    "fdc_id": 168936,
+    "description": "Wheat flour, white, all-purpose, enriched, unbleached",
+    "nutrients": 30,
+    "units": {
+      "cup": 125.0
+    }
+  },
+  {
+    "ingredient": "egg",
+    "status": "verified",
+    "fdc_id": 171287,
+    "description": "Egg, whole, raw, fresh",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "oil",
+    "status": "unresolved"
+  },
+  {
+    "ingredient": "cabbage",
+    "status": "verified",
+    "fdc_id": 169975,
+    "description": "Cabbage, raw",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "hot sauce",
+    "status": "estimated",
+    "fdc_id": 171604,
+    "description": "Sauce, peppers, hot, chili, mature red, canned",
+    "nutrients": 29,
+    "units": {
+      "cup": 245.0,
+      "tbsp": 15.0
+    }
+  },
+  {
+    "ingredient": "teriyaki sauce",
+    "status": "estimated",
+    "fdc_id": 171167,
+    "description": "Sauce, teriyaki, ready-to-serve",
+    "nutrients": 31,
+    "units": {
+      "cup": 288.0,
+      "tbsp": 18.0
+    }
+  },
+  {
+    "ingredient": "shrimp peeled",
+    "status": "estimated",
+    "fdc_id": 175179,
+    "description": "Crustaceans, shrimp, raw",
+    "nutrients": 15,
+    "units": {}
+  },
+  {
+    "ingredient": "butter",
+    "status": "estimated",
+    "fdc_id": 173410,
+    "description": "Butter, salted",
+    "nutrients": 31,
+    "units": {
+      "cup": 227.0,
+      "tbsp": 14.2
+    }
+  },
+  {
+    "ingredient": "BBQ sauce",
+    "status": "estimated",
+    "fdc_id": 174523,
+    "description": "Sauce, barbecue",
+    "nutrients": 31,
+    "units": {
+      "tbsp": 17.0
+    }
+  },
+  {
+    "ingredient": "provolone",
+    "status": "verified",
+    "fdc_id": 170850,
+    "description": "Cheese, provolone",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "coconut milk",
+    "status": "estimated",
+    "fdc_id": 170173,
+    "description": "Nuts, coconut milk, canned (liquid expressed from grated meat and water)",
+    "nutrients": 26,
+    "units": {
+      "cup": 226.0,
+      "tbsp": 15.0
+    }
+  },
+  {
+    "ingredient": "pineapple",
+    "status": "verified",
+    "fdc_id": 169124,
+    "description": "Pineapple, raw, all varieties",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "jerk seasoning",
+    "status": "unresolved"
+  },
+  {
+    "ingredient": "salmon",
+    "status": "estimated",
+    "fdc_id": 175167,
+    "description": "Fish, salmon, Atlantic, farmed, raw",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "zucchini",
+    "status": "verified",
+    "fdc_id": 169291,
+    "description": "Squash, summer, zucchini, includes skin, raw",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "cream",
+    "status": "estimated",
+    "fdc_id": 170859,
+    "description": "Cream, fluid, heavy whipping",
+    "nutrients": 31,
+    "units": {
+      "tbsp": 15.0
+    }
+  },
+  {
+    "ingredient": "sun dried tomatoes",
+    "status": "estimated",
+    "fdc_id": 168567,
+    "description": "Tomatoes, sun-dried",
+    "nutrients": 31,
+    "units": {
+      "cup": 54.0
+    }
+  },
+  {
+    "ingredient": "flank steak",
+    "status": "estimated",
+    "fdc_id": 169563,
+    "description": "Beef, flank, steak, separable lean and fat, trimmed to 0\" fat, all grades, raw",
+    "nutrients": 30,
+    "units": {}
+  },
+  {
+    "ingredient": "parsley",
+    "status": "verified",
+    "fdc_id": 170416,
+    "description": "Parsley, fresh",
+    "nutrients": 31,
+    "units": {
+      "tbsp": 3.8
+    }
+  },
+  {
+    "ingredient": "red wine vinegar",
+    "status": "verified",
+    "fdc_id": 172240,
+    "description": "Vinegar, red wine",
+    "nutrients": 18,
+    "units": {
+      "cup": 239.0,
+      "tbsp": 14.9,
+      "tsp": 5.0
+    }
+  },
+  {
+    "ingredient": "lean ground turkey",
+    "status": "estimated",
+    "fdc_id": 172850,
+    "description": "Turkey, ground, 93% lean, 7% fat, raw",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "basil",
+    "status": "verified",
+    "fdc_id": 172232,
+    "description": "Basil, fresh",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "arborio rice dry",
+    "status": "unresolved"
+  },
+  {
+    "ingredient": "low sodium broth",
+    "status": "unresolved"
+  },
+  {
+    "ingredient": "peas",
+    "status": "estimated",
+    "fdc_id": 170419,
+    "description": "Peas, green, raw",
+    "nutrients": 31,
+    "units": {
+      "cup": 145.0
+    }
+  },
+  {
+    "ingredient": "lettuce",
+    "status": "estimated",
+    "fdc_id": 169249,
+    "description": "Lettuce, green leaf, raw",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "mustard",
+    "status": "estimated",
+    "fdc_id": 172234,
+    "description": "Mustard, prepared, yellow",
+    "nutrients": 31,
+    "units": {
+      "cup": 249.0
+    }
+  },
+  {
+    "ingredient": "dry egg noodles",
+    "status": "estimated",
+    "fdc_id": 169731,
+    "description": "Noodles, egg, dry, enriched",
+    "nutrients": 31,
+    "units": {
+      "cup": 38.0
+    }
+  },
+  {
+    "ingredient": "mushrooms",
+    "status": "estimated",
+    "fdc_id": 169251,
+    "description": "Mushrooms, white, raw",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "large cucumbers",
+    "status": "estimated",
+    "fdc_id": 168409,
+    "description": "Cucumber, with peel, raw",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "peeled limes",
+    "status": "estimated",
+    "fdc_id": 168155,
+    "description": "Limes, raw",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "green apple",
+    "status": "estimated",
+    "fdc_id": 168203,
+    "description": "Apples, raw, granny smith, with skin (Includes foods for USDA's Food Distribution Program)",
+    "nutrients": 25,
+    "units": {}
+  },
+  {
+    "ingredient": "mint leaves",
+    "status": "estimated",
+    "fdc_id": 173475,
+    "description": "Spearmint, fresh",
+    "nutrients": 26,
+    "units": {
+      "tbsp": 5.7
+    }
+  },
+  {
+    "ingredient": "fl oz coconut water",
+    "status": "estimated",
+    "fdc_id": 174831,
+    "description": "Beverages, Coconut water, ready-to-drink, unsweetened",
+    "nutrients": 30,
+    "units": {
+      "cup": 245.0
+    }
+  },
+  {
+    "ingredient": "tsp sea salt",
+    "status": "unresolved"
+  },
+  {
+    "ingredient": "pineapple, peeled",
+    "status": "verified",
+    "fdc_id": 169124,
+    "description": "Pineapple, raw, all varieties",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "peeled oranges",
+    "status": "estimated",
+    "fdc_id": 169097,
+    "description": "Oranges, raw, all commercial varieties",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "carrots",
+    "status": "verified",
+    "fdc_id": 170393,
+    "description": "Carrots, raw",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "inch ginger",
+    "status": "estimated",
+    "fdc_id": 169231,
+    "description": "Ginger root, raw",
+    "nutrients": 31,
+    "units": {
+      "tsp": 2.0
+    }
+  },
+  {
+    "ingredient": "peeled lemon",
+    "status": "verified",
+    "fdc_id": 167746,
+    "description": "Lemons, raw, without peel",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "tsp turmeric",
+    "status": "estimated",
+    "fdc_id": 172231,
+    "description": "Spices, turmeric, ground",
+    "nutrients": 31,
+    "units": {
+      "tbsp": 9.4,
+      "tsp": 3.0
+    }
+  },
+  {
+    "ingredient": "medium beets",
+    "status": "estimated",
+    "fdc_id": 169145,
+    "description": "Beets, raw",
+    "nutrients": 31,
+    "units": {
+      "cup": 136.0
+    }
+  },
+  {
+    "ingredient": "red apples",
+    "status": "estimated",
+    "fdc_id": 171688,
+    "description": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "cups seedless watermelon",
+    "status": "estimated",
+    "fdc_id": 167765,
+    "description": "Watermelon, raw",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "cups spinach",
+    "status": "estimated",
+    "fdc_id": 168462,
+    "description": "Spinach, raw",
+    "nutrients": 31,
+    "units": {
+      "cup": 30.0
+    }
+  },
+  {
+    "ingredient": "cup kale",
+    "status": "estimated",
+    "fdc_id": 168421,
+    "description": "Kale, raw",
+    "nutrients": 31,
+    "units": {
+      "cup": 21.0
+    }
+  },
+  {
+    "ingredient": "celery stalks",
+    "status": "estimated",
+    "fdc_id": 169988,
+    "description": "Celery, raw",
+    "nutrients": 31,
+    "units": {
+      "tbsp": 7.5
+    }
+  },
+  {
+    "ingredient": "green apples",
+    "status": "estimated",
+    "fdc_id": 168203,
+    "description": "Apples, raw, granny smith, with skin (Includes foods for USDA's Food Distribution Program)",
+    "nutrients": 25,
+    "units": {}
+  },
+  {
+    "ingredient": "tbsp dried hibiscus",
+    "status": "unresolved"
+  },
+  {
+    "ingredient": "cups hot water",
+    "status": "estimated",
+    "fdc_id": 173647,
+    "description": "Beverages, water, tap, drinking",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "cup strawberries",
+    "status": "verified",
+    "fdc_id": 167762,
+    "description": "Strawberries, raw",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "peeled lime",
+    "status": "estimated",
+    "fdc_id": 168155,
+    "description": "Limes, raw",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "tbsp honey (optional)",
+    "status": "verified",
+    "fdc_id": 169640,
+    "description": "Honey",
+    "nutrients": 31,
+    "units": {
+      "cup": 339.0,
+      "tbsp": 21.0
+    }
+  },
+  {
+    "ingredient": "red apple",
+    "status": "estimated",
+    "fdc_id": 171688,
+    "description": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "cup pomegranate arils",
+    "status": "verified",
+    "fdc_id": 169134,
+    "description": "Pomegranates, raw",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "cup blueberries",
+    "status": "verified",
+    "fdc_id": 171711,
+    "description": "Blueberries, raw",
+    "nutrients": 31,
+    "units": {
+      "cup": 148.0
+    }
+  },
+  {
+    "ingredient": "pears",
+    "status": "estimated",
+    "fdc_id": 169118,
+    "description": "Pears, raw",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "large cucumber",
+    "status": "estimated",
+    "fdc_id": 168409,
+    "description": "Cucumber, with peel, raw",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "pink grapefruits, peeled",
+    "status": "estimated",
+    "fdc_id": 174673,
+    "description": "Grapefruit, raw, pink and red, all areas",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "oranges, peeled",
+    "status": "estimated",
+    "fdc_id": 169097,
+    "description": "Oranges, raw, all commercial varieties",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "lemon, peeled",
+    "status": "verified",
+    "fdc_id": 167746,
+    "description": "Lemons, raw, without peel",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "tsp honey",
+    "status": "verified",
+    "fdc_id": 169640,
+    "description": "Honey",
+    "nutrients": 31,
+    "units": {
+      "cup": 339.0,
+      "tbsp": 21.0
+    }
+  },
+  {
+    "ingredient": "rosemary sprig",
+    "status": "estimated",
+    "fdc_id": 173473,
+    "description": "Rosemary, fresh",
+    "nutrients": 26,
+    "units": {
+      "tbsp": 1.7,
+      "tsp": 0.7
+    }
+  },
+  {
+    "ingredient": "fl oz whole milk",
+    "status": "estimated",
+    "fdc_id": 171265,
+    "description": "Milk, whole, 3.25% milkfat, with added vitamin D",
+    "nutrients": 31,
+    "units": {
+      "cup": 244.0,
+      "tbsp": 15.0
+    }
+  },
+  {
+    "ingredient": "scoop chocolate whey",
+    "status": "unresolved"
+  },
+  {
+    "ingredient": "medium banana",
+    "status": "verified",
+    "fdc_id": 173944,
+    "description": "Bananas, raw",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "cup rolled oats",
+    "status": "estimated",
+    "fdc_id": 173904,
+    "description": "Cereals, oats, regular and quick, not fortified, dry",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "tbsp peanut butter",
+    "status": "estimated",
+    "fdc_id": 174266,
+    "description": "Peanut butter, smooth style, with salt (Includes foods for USDA's Food Distribution Program)",
+    "nutrients": 31,
+    "units": {
+      "cup": 258.0,
+      "tbsp": 16.0
+    }
+  },
+  {
+    "ingredient": "cup nonfat plain Greek yogurt",
+    "status": "estimated",
+    "fdc_id": 170894,
+    "description": "Yogurt, Greek, plain, nonfat (Includes foods for USDA's Food Distribution Program)",
+    "nutrients": 31,
+    "units": {}
+  },
+  {
+    "ingredient": "tbsp honey",
+    "status": "verified",
+    "fdc_id": 169640,
+    "description": "Honey",
+    "nutrients": 31,
+    "units": {
+      "cup": 339.0,
+      "tbsp": 21.0
+    }
+  },
+  {
+    "ingredient": "g creatine (optional)",
+    "status": "unresolved"
+  }
+]

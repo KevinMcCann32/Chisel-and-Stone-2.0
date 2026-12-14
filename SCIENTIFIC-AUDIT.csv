@@ -1,0 +1,547 @@
+id,criterion,status,value
+creatine,identity,not recovered,
+creatine,mechanism,not recovered,
+creatine,establishedBenefits,not recovered,
+creatine,emergingBenefits,recovered summary,Little direct endurance value
+creatine,evidenceGrades,recovered summary,A: repeated high-intensity performance and strength
+creatine,studiedDosage,not recovered,
+creatine,administration,not recovered,
+creatine,bioavailability,not recovered,
+creatine,adverseEffects,not recovered,
+creatine,contraindications,not recovered,
+creatine,interactions,not recovered,
+creatine,safetyThresholds,not recovered,
+creatine,references,recovered summary,['https://ods.od.nih.gov/factsheets/ExerciseAndAthleticPerformance-HealthProfessional/']
+creatine,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
+beta,identity,not recovered,
+beta,mechanism,not recovered,
+beta,establishedBenefits,not recovered,
+beta,emergingBenefits,recovered summary,Limited outside appropriate effort durations
+beta,evidenceGrades,recovered summary,B: high-intensity exercise capacity
+beta,studiedDosage,not recovered,
+beta,administration,not recovered,
+beta,bioavailability,not recovered,
+beta,adverseEffects,not recovered,
+beta,contraindications,not recovered,
+beta,interactions,not recovered,
+beta,safetyThresholds,not recovered,
+beta,references,recovered summary,['https://ods.od.nih.gov/factsheets/ExerciseAndAthleticPerformance-HealthProfessional/']
+beta,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
+citrulline,identity,not recovered,
+citrulline,mechanism,not recovered,
+citrulline,establishedBenefits,not recovered,
+citrulline,emergingBenefits,recovered summary,Inconsistent human results
+citrulline,evidenceGrades,recovered summary,C: exercise performance
+citrulline,studiedDosage,not recovered,
+citrulline,administration,not recovered,
+citrulline,bioavailability,not recovered,
+citrulline,adverseEffects,not recovered,
+citrulline,contraindications,not recovered,
+citrulline,interactions,not recovered,
+citrulline,safetyThresholds,not recovered,
+citrulline,references,recovered summary,['https://ods.od.nih.gov/factsheets/ExerciseAndAthleticPerformance-HealthProfessional/']
+citrulline,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
+caffeine,identity,not recovered,
+caffeine,mechanism,not recovered,
+caffeine,establishedBenefits,not recovered,
+caffeine,emergingBenefits,recovered summary,Individual response varies
+caffeine,evidenceGrades,recovered summary,A: endurance/intermittent performance and alertness
+caffeine,studiedDosage,not recovered,
+caffeine,administration,not recovered,
+caffeine,bioavailability,not recovered,
+caffeine,adverseEffects,not recovered,
+caffeine,contraindications,not recovered,
+caffeine,interactions,not recovered,
+caffeine,safetyThresholds,not recovered,
+caffeine,references,recovered summary,['https://ods.od.nih.gov/factsheets/ExerciseAndAthleticPerformance-HealthProfessional/']
+caffeine,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
+nitrate,identity,not recovered,
+nitrate,mechanism,not recovered,
+nitrate,establishedBenefits,not recovered,
+nitrate,emergingBenefits,recovered summary,Event-specific use unresolved
+nitrate,evidenceGrades,recovered summary,B: exercise economy and endurance in selected populations
+nitrate,studiedDosage,not recovered,
+nitrate,administration,not recovered,
+nitrate,bioavailability,not recovered,
+nitrate,adverseEffects,not recovered,
+nitrate,contraindications,not recovered,
+nitrate,interactions,not recovered,
+nitrate,safetyThresholds,not recovered,
+nitrate,references,recovered summary,['https://ods.od.nih.gov/factsheets/ExerciseAndAthleticPerformance-HealthProfessional/']
+nitrate,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
+whey,identity,not recovered,
+whey,mechanism,not recovered,
+whey,establishedBenefits,not recovered,
+whey,emergingBenefits,recovered summary,Benefit depends on total intake
+whey,evidenceGrades,recovered summary,"A: protein adequacy, muscle protein synthesis and training support"
+whey,studiedDosage,recovered summary,Report cites total protein 1.4–2.0 g/kg/day and commonly studied 20–40 g per meal for exercising adults; not a product-specific prescription.
+whey,administration,not recovered,
+whey,bioavailability,not recovered,
+whey,adverseEffects,not recovered,
+whey,contraindications,not recovered,
+whey,interactions,not recovered,
+whey,safetyThresholds,not recovered,
+whey,references,recovered summary,['https://doi.org/10.1186/s12970-017-0177-8']
+whey,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
+casein,identity,not recovered,
+casein,mechanism,not recovered,
+casein,establishedBenefits,not recovered,
+casein,emergingBenefits,recovered summary,Timing advantage uncertain
+casein,evidenceGrades,recovered summary,A: complete protein and muscle protein synthesis; B: overnight muscle protein synthesis
+casein,studiedDosage,recovered summary,Report cites total protein 1.4–2.0 g/kg/day and commonly studied 20–40 g per meal for exercising adults; not a product-specific prescription.
+casein,administration,not recovered,
+casein,bioavailability,not recovered,
+casein,adverseEffects,not recovered,
+casein,contraindications,not recovered,
+casein,interactions,not recovered,
+casein,safetyThresholds,not recovered,
+casein,references,recovered summary,['https://doi.org/10.1186/s12970-017-0177-8']
+casein,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
+plant,identity,not recovered,
+plant,mechanism,not recovered,
+plant,establishedBenefits,not recovered,
+plant,emergingBenefits,recovered summary,Source equivalence unresolved
+plant,evidenceGrades,recovered summary,B: training outcomes with adequate dose and amino-acid quality
+plant,studiedDosage,recovered summary,Report cites total protein 1.4–2.0 g/kg/day and commonly studied 20–40 g per meal for exercising adults; not a product-specific prescription.
+plant,administration,not recovered,
+plant,bioavailability,not recovered,
+plant,adverseEffects,not recovered,
+plant,contraindications,not recovered,
+plant,interactions,not recovered,
+plant,safetyThresholds,not recovered,
+plant,references,recovered summary,['https://doi.org/10.1186/s12970-017-0177-8']
+plant,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
+eaa,identity,not recovered,
+eaa,mechanism,not recovered,
+eaa,establishedBenefits,not recovered,
+eaa,emergingBenefits,recovered summary,Long-term isolated amino acid effects unresolved
+eaa,evidenceGrades,recovered summary,A: acute muscle protein synthesis; C: incremental long-term benefit over adequate protein
+eaa,studiedDosage,not recovered,
+eaa,administration,not recovered,
+eaa,bioavailability,not recovered,
+eaa,adverseEffects,not recovered,
+eaa,contraindications,not recovered,
+eaa,interactions,not recovered,
+eaa,safetyThresholds,not recovered,
+eaa,references,recovered summary,['https://doi.org/10.1186/s12970-017-0177-8']
+eaa,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
+bcaa,identity,not recovered,
+bcaa,mechanism,not recovered,
+bcaa,establishedBenefits,not recovered,
+bcaa,emergingBenefits,recovered summary,Incomplete essential amino acid complement
+bcaa,evidenceGrades,recovered summary,D: broad performance/body composition claims; C: soreness signals
+bcaa,studiedDosage,not recovered,
+bcaa,administration,not recovered,
+bcaa,bioavailability,not recovered,
+bcaa,adverseEffects,not recovered,
+bcaa,contraindications,not recovered,
+bcaa,interactions,not recovered,
+bcaa,safetyThresholds,not recovered,
+bcaa,references,recovered summary,['https://doi.org/10.1186/s12970-017-0177-8']
+bcaa,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
+d3,identity,not recovered,
+d3,mechanism,not recovered,
+d3,establishedBenefits,not recovered,
+d3,emergingBenefits,recovered summary,No general performance benefit established
+d3,evidenceGrades,recovered summary,A: deficiency correction and bone physiology; D: ergogenic use in replete adults
+d3,studiedDosage,not recovered,
+d3,administration,not recovered,
+d3,bioavailability,not recovered,
+d3,adverseEffects,not recovered,
+d3,contraindications,not recovered,
+d3,interactions,not recovered,
+d3,safetyThresholds,recovered summary,"US adult UL 100 mcg (4,000 IU)/day total intake."
+d3,references,recovered summary,['https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/']
+d3,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
+k2,identity,not recovered,
+k2,mechanism,not recovered,
+k2,establishedBenefits,not recovered,
+k2,emergingBenefits,recovered summary,Form-specific benefits uncertain
+k2,evidenceGrades,recovered summary,A: vitamin K physiological adequacy; C/D: K2-specific bone/vascular claims
+k2,studiedDosage,not recovered,
+k2,administration,not recovered,
+k2,bioavailability,not recovered,
+k2,adverseEffects,not recovered,
+k2,contraindications,not recovered,
+k2,interactions,recovered summary,Warfarin and related vitamin K antagonists.
+k2,safetyThresholds,recovered summary,No established US UL for vitamin K; warfarin interaction remains important.
+k2,references,not recovered,[]
+k2,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
+c,identity,not recovered,
+c,mechanism,not recovered,
+c,establishedBenefits,not recovered,
+c,emergingBenefits,recovered summary,No broad performance benefit
+c,evidenceGrades,recovered summary,A: deficiency prevention; B: modest cold-duration effect
+c,studiedDosage,not recovered,
+c,administration,not recovered,
+c,bioavailability,not recovered,
+c,adverseEffects,not recovered,
+c,contraindications,not recovered,
+c,interactions,not recovered,
+c,safetyThresholds,recovered summary,"US adult UL 2,000 mg/day total intake."
+c,references,not recovered,[]
+c,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
+b12,identity,not recovered,
+b12,mechanism,not recovered,
+b12,establishedBenefits,not recovered,
+b12,emergingBenefits,recovered summary,No extra energy benefit established
+b12,evidenceGrades,recovered summary,A: deficiency treatment; D: energy benefit in replete adults
+b12,studiedDosage,not recovered,
+b12,administration,not recovered,
+b12,bioavailability,not recovered,
+b12,adverseEffects,not recovered,
+b12,contraindications,not recovered,
+b12,interactions,not recovered,
+b12,safetyThresholds,recovered summary,No established US UL; not evidence of unlimited safety.
+b12,references,not recovered,[]
+b12,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
+b6,identity,not recovered,
+b6,mechanism,not recovered,
+b6,establishedBenefits,not recovered,
+b6,emergingBenefits,recovered summary,Neuropathy risk
+b6,evidenceGrades,recovered summary,A: deficiency correction; D: high-dose wellness claims
+b6,studiedDosage,not recovered,
+b6,administration,not recovered,
+b6,bioavailability,not recovered,
+b6,adverseEffects,not recovered,
+b6,contraindications,not recovered,
+b6,interactions,not recovered,
+b6,safetyThresholds,recovered summary,US adult UL 100 mg/day; EFSA adult UL 12 mg/day. Neuropathy risk.
+b6,references,recovered summary,['https://ods.od.nih.gov/factsheets/VitaminB6-HealthProfessional/']
+b6,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
+folate,identity,not recovered,
+folate,mechanism,not recovered,
+folate,establishedBenefits,not recovered,
+folate,emergingBenefits,recovered summary,Do not generalize to all forms
+folate,evidenceGrades,recovered summary,A: deficiency correction and neural tube defect prevention with folic acid
+folate,studiedDosage,not recovered,
+folate,administration,not recovered,
+folate,bioavailability,not recovered,
+folate,adverseEffects,not recovered,
+folate,contraindications,not recovered,
+folate,interactions,not recovered,
+folate,safetyThresholds,recovered summary,"US adult UL 1,000 mcg/day folic acid from supplements and fortified foods."
+folate,references,not recovered,[]
+folate,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
+a,identity,not recovered,
+a,mechanism,not recovered,
+a,establishedBenefits,not recovered,
+a,emergingBenefits,recovered summary,Excess preformed vitamin A can be harmful
+a,evidenceGrades,recovered summary,A: deficiency correction
+a,studiedDosage,not recovered,
+a,administration,not recovered,
+a,bioavailability,not recovered,
+a,adverseEffects,not recovered,
+a,contraindications,not recovered,
+a,interactions,not recovered,
+a,safetyThresholds,recovered summary,"US adult UL 3,000 mcg RAE/day preformed vitamin A only."
+a,references,recovered summary,['https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/']
+a,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
+e,identity,not recovered,
+e,mechanism,not recovered,
+e,establishedBenefits,not recovered,
+e,emergingBenefits,recovered summary,High-dose benefit unestablished
+e,evidenceGrades,recovered summary,A: deficiency correction; D: routine high-dose disease/performance prevention
+e,studiedDosage,not recovered,
+e,administration,not recovered,
+e,bioavailability,not recovered,
+e,adverseEffects,not recovered,
+e,contraindications,not recovered,
+e,interactions,not recovered,
+e,safetyThresholds,not recovered,
+e,references,not recovered,[]
+e,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
+magnesium,identity,not recovered,
+magnesium,mechanism,not recovered,
+magnesium,establishedBenefits,not recovered,
+magnesium,emergingBenefits,recovered summary,Glycinate-specific benefits not established in supplied report
+magnesium,evidenceGrades,recovered summary,A: magnesium deficiency correction; C: sleep; D: general ergogenic use
+magnesium,studiedDosage,not recovered,
+magnesium,administration,not recovered,
+magnesium,bioavailability,not recovered,
+magnesium,adverseEffects,not recovered,
+magnesium,contraindications,not recovered,
+magnesium,interactions,not recovered,
+magnesium,safetyThresholds,recovered summary,US adult UL 350 mg/day supplemental magnesium; excludes food magnesium.
+magnesium,references,not recovered,[]
+magnesium,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
+zinc,identity,not recovered,
+zinc,mechanism,not recovered,
+zinc,establishedBenefits,not recovered,
+zinc,emergingBenefits,recovered summary,Form-specific findings
+zinc,evidenceGrades,recovered summary,A: deficiency correction; B: selected cold-lozenge evidence
+zinc,studiedDosage,not recovered,
+zinc,administration,not recovered,
+zinc,bioavailability,not recovered,
+zinc,adverseEffects,not recovered,
+zinc,contraindications,not recovered,
+zinc,interactions,not recovered,
+zinc,safetyThresholds,recovered summary,US adult UL 40 mg/day total intake.
+zinc,references,not recovered,[]
+zinc,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
+calcium,identity,not recovered,
+calcium,mechanism,not recovered,
+calcium,establishedBenefits,not recovered,
+calcium,emergingBenefits,recovered summary,Fracture outcomes depend on baseline context
+calcium,evidenceGrades,recovered summary,A: adequacy and bone physiology
+calcium,studiedDosage,not recovered,
+calcium,administration,not recovered,
+calcium,bioavailability,not recovered,
+calcium,adverseEffects,not recovered,
+calcium,contraindications,not recovered,
+calcium,interactions,not recovered,
+calcium,safetyThresholds,not recovered,
+calcium,references,not recovered,[]
+calcium,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
+iron,identity,not recovered,
+iron,mechanism,not recovered,
+iron,establishedBenefits,not recovered,
+iron,emergingBenefits,recovered summary,Clinical assessment needed
+iron,evidenceGrades,recovered summary,A: confirmed iron deficiency treatment; D: supplementation in iron-replete adults
+iron,studiedDosage,not recovered,
+iron,administration,not recovered,
+iron,bioavailability,not recovered,
+iron,adverseEffects,not recovered,
+iron,contraindications,not recovered,
+iron,interactions,not recovered,
+iron,safetyThresholds,recovered summary,US adult UL 45 mg/day for healthy adults.
+iron,references,recovered summary,['https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/']
+iron,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
+selenium,identity,not recovered,
+selenium,mechanism,not recovered,
+selenium,establishedBenefits,not recovered,
+selenium,emergingBenefits,recovered summary,No broad preventive benefit established
+selenium,evidenceGrades,recovered summary,A: deficiency correction; D: routine disease prevention
+selenium,studiedDosage,not recovered,
+selenium,administration,not recovered,
+selenium,bioavailability,not recovered,
+selenium,adverseEffects,not recovered,
+selenium,contraindications,not recovered,
+selenium,interactions,not recovered,
+selenium,safetyThresholds,not recovered,
+selenium,references,not recovered,[]
+selenium,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
+iodine,identity,not recovered,
+iodine,mechanism,not recovered,
+iodine,establishedBenefits,not recovered,
+iodine,emergingBenefits,recovered summary,Excess can disrupt thyroid function
+iodine,evidenceGrades,recovered summary,A: deficiency prevention; D: metabolism/weight-loss claims in sufficient adults
+iodine,studiedDosage,not recovered,
+iodine,administration,not recovered,
+iodine,bioavailability,not recovered,
+iodine,adverseEffects,not recovered,
+iodine,contraindications,not recovered,
+iodine,interactions,not recovered,
+iodine,safetyThresholds,recovered summary,"US adult UL 1,100 mcg/day."
+iodine,references,not recovered,[]
+iodine,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
+omega,identity,not recovered,
+omega,mechanism,not recovered,
+omega,establishedBenefits,not recovered,
+omega,emergingBenefits,recovered summary,Other outcomes mixed
+omega,evidenceGrades,recovered summary,A: therapeutic triglyceride lowering at appropriate clinical doses
+omega,studiedDosage,not recovered,
+omega,administration,not recovered,
+omega,bioavailability,not recovered,
+omega,adverseEffects,not recovered,
+omega,contraindications,not recovered,
+omega,interactions,not recovered,
+omega,safetyThresholds,recovered summary,No US EPA+DHA UL; EFSA safety observation up to 5 g/day supplemental EPA+DHA is not a UL or recommended dose.
+omega,references,recovered summary,['https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/']
+omega,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
+algae,identity,not recovered,
+algae,mechanism,not recovered,
+algae,establishedBenefits,not recovered,
+algae,emergingBenefits,recovered summary,Fewer source-specific clinical outcome trials
+algae,evidenceGrades,recovered summary,A: raising EPA/DHA status
+algae,studiedDosage,not recovered,
+algae,administration,not recovered,
+algae,bioavailability,not recovered,
+algae,adverseEffects,not recovered,
+algae,contraindications,not recovered,
+algae,interactions,not recovered,
+algae,safetyThresholds,not recovered,
+algae,references,not recovered,[]
+algae,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
+flax,identity,not recovered,
+flax,mechanism,not recovered,
+flax,establishedBenefits,not recovered,
+flax,emergingBenefits,recovered summary,Limited conversion
+flax,evidenceGrades,recovered summary,A: ALA provision; D: full substitute for preformed EPA/DHA
+flax,studiedDosage,not recovered,
+flax,administration,not recovered,
+flax,bioavailability,not recovered,
+flax,adverseEffects,not recovered,
+flax,contraindications,not recovered,
+flax,interactions,not recovered,
+flax,safetyThresholds,not recovered,
+flax,references,not recovered,[]
+flax,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
+sodium,identity,not recovered,
+sodium,mechanism,not recovered,
+sodium,establishedBenefits,not recovered,
+sodium,emergingBenefits,recovered summary,Individualize to sweat and fluid losses
+sodium,evidenceGrades,recovered summary,A: essential physiology; B: targeted prolonged/hot-exercise replacement
+sodium,studiedDosage,not recovered,
+sodium,administration,recovered summary,"Individualize to duration, heat, sweat rate, sweat sodium and fluid replacement."
+sodium,bioavailability,not recovered,
+sodium,adverseEffects,not recovered,
+sodium,contraindications,not recovered,
+sodium,interactions,not recovered,
+sodium,safetyThresholds,recovered summary,"No sodium UL in current NASEM framework; adult AI 1,500 mg/day, CDRR 2,300 mg/day. Neither is an exercise replacement dose."
+sodium,references,recovered summary,['https://nap.nationalacademies.org/resource/25353/030519DRISodiumPotassium.pdf']
+sodium,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
+potassium,identity,not recovered,
+potassium,mechanism,not recovered,
+potassium,establishedBenefits,not recovered,
+potassium,emergingBenefits,recovered summary,Routine exercise supplementation usually unnecessary
+potassium,evidenceGrades,recovered summary,A: essential physiology
+potassium,studiedDosage,not recovered,
+potassium,administration,not recovered,
+potassium,bioavailability,not recovered,
+potassium,adverseEffects,not recovered,
+potassium,contraindications,not recovered,
+potassium,interactions,not recovered,
+potassium,safetyThresholds,not recovered,
+potassium,references,not recovered,[]
+potassium,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
+electrolytes,identity,not recovered,
+electrolytes,mechanism,not recovered,
+electrolytes,establishedBenefits,not recovered,
+electrolytes,emergingBenefits,recovered summary,Formulation-specific
+electrolytes,evidenceGrades,recovered summary,B: appropriate prolonged/hot/high-sweat contexts
+electrolytes,studiedDosage,not recovered,
+electrolytes,administration,not recovered,
+electrolytes,bioavailability,not recovered,
+electrolytes,adverseEffects,not recovered,
+electrolytes,contraindications,not recovered,
+electrolytes,interactions,not recovered,
+electrolytes,safetyThresholds,not recovered,
+electrolytes,references,not recovered,[]
+electrolytes,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
+ash,identity,not recovered,
+ash,mechanism,not recovered,
+ash,establishedBenefits,not recovered,
+ash,emergingBenefits,recovered summary,Extract equivalence and long-term safety uncertain
+ash,evidenceGrades,recovered summary,B: stress/sleep with some preparations; C: performance/testosterone
+ash,studiedDosage,not recovered,
+ash,administration,not recovered,
+ash,bioavailability,not recovered,
+ash,adverseEffects,recovered summary,Rare liver injury reported.
+ash,contraindications,not recovered,
+ash,interactions,recovered summary,Thyroid and drug interactions noted; specific details not recovered.
+ash,safetyThresholds,not recovered,
+ash,references,recovered summary,['https://www.nccih.nih.gov/health/ashwagandha']
+ash,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
+rhodiola,identity,not recovered,
+rhodiola,mechanism,not recovered,
+rhodiola,establishedBenefits,not recovered,
+rhodiola,emergingBenefits,recovered summary,Insufficient reliable evidence
+rhodiola,evidenceGrades,recovered summary,C/D: broad claimed benefits
+rhodiola,studiedDosage,not recovered,
+rhodiola,administration,not recovered,
+rhodiola,bioavailability,not recovered,
+rhodiola,adverseEffects,not recovered,
+rhodiola,contraindications,not recovered,
+rhodiola,interactions,not recovered,
+rhodiola,safetyThresholds,not recovered,
+rhodiola,references,not recovered,[]
+rhodiola,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
+curcumin,identity,not recovered,
+curcumin,mechanism,not recovered,
+curcumin,establishedBenefits,not recovered,
+curcumin,emergingBenefits,recovered summary,Formulation and liver safety caveats
+curcumin,evidenceGrades,recovered summary,B: knee osteoarthritis symptoms
+curcumin,studiedDosage,not recovered,
+curcumin,administration,not recovered,
+curcumin,bioavailability,recovered summary,Formulation-dependent; products not interchangeable.
+curcumin,adverseEffects,recovered summary,Liver injury reported with some enhanced-bioavailability formulations.
+curcumin,contraindications,not recovered,
+curcumin,interactions,not recovered,
+curcumin,safetyThresholds,not recovered,
+curcumin,references,not recovered,[]
+curcumin,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
+cherry,identity,not recovered,
+cherry,mechanism,not recovered,
+cherry,establishedBenefits,not recovered,
+cherry,emergingBenefits,recovered summary,Heterogeneous findings
+cherry,evidenceGrades,recovered summary,B: selected recovery outcomes; C: soreness/performance overall
+cherry,studiedDosage,not recovered,
+cherry,administration,not recovered,
+cherry,bioavailability,not recovered,
+cherry,adverseEffects,not recovered,
+cherry,contraindications,not recovered,
+cherry,interactions,not recovered,
+cherry,safetyThresholds,not recovered,
+cherry,references,not recovered,[]
+cherry,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
+psyllium,identity,not recovered,
+psyllium,mechanism,not recovered,
+psyllium,establishedBenefits,not recovered,
+psyllium,emergingBenefits,recovered summary,Magnitude and dosing depend on context
+psyllium,evidenceGrades,recovered summary,A: constipation and LDL lowering
+psyllium,studiedDosage,not recovered,
+psyllium,administration,not recovered,
+psyllium,bioavailability,not recovered,
+psyllium,adverseEffects,not recovered,
+psyllium,contraindications,not recovered,
+psyllium,interactions,not recovered,
+psyllium,safetyThresholds,not recovered,
+psyllium,references,recovered summary,['https://pubmed.ncbi.nlm.nih.gov/35816465/']
+psyllium,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
+probiotic,identity,not recovered,
+probiotic,mechanism,not recovered,
+probiotic,establishedBenefits,not recovered,
+probiotic,emergingBenefits,recovered summary,Strain-specific; some evidence low certainty
+probiotic,evidenceGrades,recovered summary,B: selected antibiotic-associated diarrhea outcomes
+probiotic,studiedDosage,not recovered,
+probiotic,administration,not recovered,
+probiotic,bioavailability,not recovered,
+probiotic,adverseEffects,not recovered,
+probiotic,contraindications,not recovered,
+probiotic,interactions,not recovered,
+probiotic,safetyThresholds,not recovered,
+probiotic,references,not recovered,[]
+probiotic,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
+collagen,identity,not recovered,
+collagen,mechanism,not recovered,
+collagen,establishedBenefits,not recovered,
+collagen,emergingBenefits,recovered summary,Structural tissue modification unresolved; not complete protein
+collagen,evidenceGrades,recovered summary,B: modest osteoarthritis and selected training/connective-tissue outcomes
+collagen,studiedDosage,not recovered,
+collagen,administration,not recovered,
+collagen,bioavailability,not recovered,
+collagen,adverseEffects,not recovered,
+collagen,contraindications,not recovered,
+collagen,interactions,not recovered,
+collagen,safetyThresholds,not recovered,
+collagen,references,not recovered,[]
+collagen,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
+glucosamine,identity,not recovered,
+glucosamine,mechanism,not recovered,
+glucosamine,establishedBenefits,not recovered,
+glucosamine,emergingBenefits,recovered summary,Conflicting formulations and guidelines
+glucosamine,evidenceGrades,recovered summary,C: knee osteoarthritis symptoms
+glucosamine,studiedDosage,not recovered,
+glucosamine,administration,not recovered,
+glucosamine,bioavailability,not recovered,
+glucosamine,adverseEffects,not recovered,
+glucosamine,contraindications,not recovered,
+glucosamine,interactions,not recovered,
+glucosamine,safetyThresholds,not recovered,
+glucosamine,references,not recovered,[]
+glucosamine,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
+lactase,identity,not recovered,
+lactase,mechanism,not recovered,
+lactase,establishedBenefits,not recovered,
+lactase,emergingBenefits,recovered summary,Does not treat milk allergy
+lactase,evidenceGrades,recovered summary,B: lactose intolerance symptom reduction with lactose exposure
+lactase,studiedDosage,not recovered,
+lactase,administration,not recovered,
+lactase,bioavailability,not recovered,
+lactase,adverseEffects,not recovered,
+lactase,contraindications,recovered summary,Does not make milk protein safe in milk allergy.
+lactase,interactions,not recovered,
+lactase,safetyThresholds,not recovered,
+lactase,references,not recovered,[]
+lactase,verificationMetadata,recovered summary,Reconstructed from supplied research PDF (reported review 2026-12-13); not original JSON. Detailed field verification incomplete.
